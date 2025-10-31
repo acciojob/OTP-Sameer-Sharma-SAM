@@ -1,1 +1,61 @@
 /*  your css code here. If applicable */
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
+	background-color: #f8fafc;
+	display:flex;
+	align-items:center;
+    justify-content:center;
+	height:100vh;
+}
+
+.OTP-container{
+	background-color:#fff;
+	border:2px solid #000;
+	border-radius:10px;
+	width:500px;
+	padding:20px;
+	text-align:center;
+}
+	
+#verification_heading{
+	margin-bottom:10px;
+}
+
+#verification_subtext{
+	color:#555;
+	font-size:15px;
+	margin-bottom:20px;
+}
+.code-container{
+	display:flex;
+	justify-content:center;
+	gap:10px;
+	margin-bottom:20px;
+}
+
+.code{
+	width:50px;
+	height:60px;
+	text-align:center;
+	font-size:2rem;
+	border:1px solid #ccc;
+		border-radius:8px;
+}
+
+.note{
+		margin:10px;
+	background-color:#f1f1f1;
+	color:#555;
+	font-size:0.9rem;
+	padding:10px;
+	border-radius:7px;
+}
+
+
+
